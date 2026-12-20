@@ -622,3 +622,23 @@ a {
     gap: 0.25rem;
   }
 }
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.hero-meta .eyebrow {
+  margin-bottom: 0;
+}
+
+.open-badge {
+  font-size: 0.74rem;
+  font-weight: 600;
+  background: var(--green-bg);
+  color: var(--green-text);
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+}
