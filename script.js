@@ -2,6 +2,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  // Navbar border on scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 10);
+  });
+
   // Mobile menu toggle
   const menuToggle = document.getElementById('menuToggle');
   const navLinks = document.getElementById('navLinks');
@@ -21,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const navItems = document.querySelectorAll('.nav-links a[href^="#"]');
 
   const highlightNav = () => {
-    const scrollPos = window.scrollY + 100;
+    const scrollPos = window.scrollY + 110;
     sections.forEach((section) => {
       const top = section.offsetTop;
       const height = section.offsetHeight;
@@ -45,13 +51,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (index === 0) {
       card.classList.add('open');
       toggleBtn.setAttribute('aria-expanded', 'true');
-      toggleBtn.textContent = '− Hide';
+      toggleBtn.textContent = 'Hide Breakdown −';
     }
 
     header.addEventListener('click', () => {
       const isOpen = card.classList.toggle('open');
       toggleBtn.setAttribute('aria-expanded', isOpen);
-      toggleBtn.textContent = isOpen ? '− Hide' : '+ Expand';
+      toggleBtn.textContent = isOpen ? 'Hide Breakdown −' : 'View Breakdown +';
     });
   });
 
