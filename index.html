@@ -3,320 +3,377 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mmahek Dudhediya — Product, Analytics &amp; Web Builds</title>
+  <title>Mmahek Dudhediya | Business × Tech Portfolio</title>
+  <meta name="description" content="Mmahek Dudhediya — Electronics & Computer Engineering student building AI-powered products and full-stack applications at the intersection of business and technology." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Top Navigation -->
-  <header class="site-header">
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#" class="brand">Mmahek Dudhediya</a>
-
-      <button
-        type="button"
-        class="nav-toggle"
-        id="navToggle"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-      >
-        <span></span>
-        <span></span>
-      </button>
-
+      <a href="#home" class="logo">MD<span>.</span></a>
       <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
         <a href="#projects">Projects</a>
-        <a href="#teardowns">Teardowns</a>
-        <a href="#build-log">Build Log</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
         <a href="#contact" class="nav-cta">Contact</a>
       </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <main class="container">
-    <!-- Hero Section -->
-    <section class="hero" aria-label="Introduction">
-      <div class="status-pill">
-        <span class="status-dot" aria-hidden="true"></span>
-        Open to Summer 2027 Internships · Product, Analytics &amp; Full-Stack
-      </div>
+  <main>
+    <!-- 1. Home / Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="badge fade-up">Electronics & Computer Engineering · Business × Tech</div>
+        <h1 class="fade-up">Mmahek Dudhediya</h1>
+        <p class="hero-subtitle fade-up">
+          Aspiring AI Product Manager <span class="divider">|</span> Software & Product Development
+        </p>
+        <p class="hero-desc fade-up">
+          Building AI-powered products and full-stack applications that bridge technical execution with business strategy, user experience, and measurable real-world impact.
+        </p>
+        <div class="hero-actions fade-up">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#case-studies" class="btn btn-secondary">Read Case Studies</a>
+        </div>
 
-      <h1>
-        I build practical web products from everyday problems and break down how products work.
-      </h1>
-
-      <p class="hero-sub">
-        Third-year tech student in Pune shipping end-to-end builds and product teardowns in
-        public—learning and building one layer at a time.
-      </p>
-
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">View Roadmap &amp; Builds ↓</a>
-        <a href="https://github.com/your-username" target="_blank" rel="noreferrer" class="btn btn-secondary">
-          GitHub ↗
-        </a>
-        <a href="https://linkedin.com/in/your-username" target="_blank" rel="noreferrer" class="btn btn-secondary">
-          LinkedIn ↗
-        </a>
+        <div class="pillars-grid fade-up">
+          <div class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>AI-Powered Applications</h3>
+            <p>Integrating LLMs and intelligent workflows to solve high-friction user problems.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Full-Stack Development</h3>
+            <p>Shipping end-to-end, responsive web applications from database design to UI.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Product Discovery & Analysis</h3>
+            <p>Mapping user pain points, defining MVPs, and aligning features with business goals.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">04</span>
+            <h3>Experimentation & Analytics</h3>
+            <p>Tracking funnels, running iterations, and using data to guide product decisions.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- 2. Projects -->
     <section id="projects" class="section">
-      <div class="section-header">
-        <div>
-          <h2>Projects &amp; Roadmap</h2>
-          <p class="section-desc">
-            End-to-end builds planned through April 2027—each paired with a live app and a
-            product case study.
-          </p>
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-tag">Selected Work</span>
+          <h2>Projects in Progress</h2>
+          <p>Three substantial builds currently under active development, combining engineering execution with clear user and business value.</p>
         </div>
 
-        <div class="filter-group" role="group" aria-label="Filter projects by status">
-          <button type="button" class="filter-btn active" data-filter="all">All (3)</button>
-          <button type="button" class="filter-btn" data-filter="building">In Progress</button>
-          <button type="button" class="filter-btn" data-filter="planned">Planned</button>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card fade-up">
+            <div class="project-top">
+              <div class="tag-group">
+                <span class="tag">AI · Full-Stack</span>
+                <span class="status-badge">In Progress</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/MDTech06" target="_blank" rel="noopener" aria-label="GitHub Profile">GitHub ↗</a>
+              </div>
+            </div>
+            <h3>AI Workflow Assistant</h3>
+            <p>
+              An intelligent web app being built to automate document summarization and action-item extraction for student and team workflows, reducing manual review time.
+            </p>
+            <div class="project-impact">
+              <strong>Business Lens:</strong> Designed around freemium adoption and repeat weekly usage.
+            </div>
+            <div class="tech-stack">
+              <span>React</span><span>Node.js</span><span>OpenAI API</span><span>PostgreSQL</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card fade-up">
+            <div class="project-top">
+              <div class="tag-group">
+                <span class="tag">Product · Analytics</span>
+                <span class="status-badge">In Progress</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/MDTech06" target="_blank" rel="noopener" aria-label="GitHub Profile">GitHub ↗</a>
+              </div>
+            </div>
+            <h3>Smart Campus / Community Hub</h3>
+            <p>
+              A full-stack platform in development to centralize event discovery, registrations, and feedback loops for student clubs and community initiatives.
+            </p>
+            <div class="project-impact">
+              <strong>Business Lens:</strong> Focused on lowering drop-off in registration flows and improving organizer visibility.
+            </div>
+            <div class="tech-stack">
+              <span>Next.js</span><span>Tailwind</span><span>Firebase</span><span>Analytics</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card fade-up">
+            <div class="project-top">
+              <div class="tag-group">
+                <span class="tag">Data · Full-Stack</span>
+                <span class="status-badge">In Progress</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/MDTech06" target="_blank" rel="noopener" aria-label="GitHub Profile">GitHub ↗</a>
+              </div>
+            </div>
+            <h3>Decision & Metrics Dashboard</h3>
+            <p>
+              An interactive analytics app currently being built to transform raw operational CSV/API data into digestible KPIs, cohort views, and trend alerts for non-technical stakeholders.
+            </p>
+            <div class="project-impact">
+              <strong>Business Lens:</strong> Turns fragmented spreadsheets into actionable growth and retention insights.
+            </div>
+            <div class="tech-stack">
+              <span>JavaScript</span><span>Python</span><span>REST API</span><span>Chart.js</span>
+            </div>
+          </article>
         </div>
-      </div>
-
-      <div class="project-list">
-        <!-- Project 1 -->
-        <article class="project-card" data-status="building">
-          <div class="card-top">
-            <div>
-              <span class="card-index">BUILD 01 · TARGET: JAN 10, 2027</span>
-              <h3>[Project 1 Name — e.g., Daily Focus &amp; Habit Tracker]</h3>
-            </div>
-            <span class="badge badge-active">In Progress</span>
-          </div>
-
-          <p class="problem-line">
-            <strong>Problem:</strong> [Describe the personal or everyday friction you want to solve
-            in 1–2 clear lines.]
-          </p>
-
-          <ul class="feature-list">
-            <li>Core MVP workflow to log and review daily progress in under 30 seconds.</li>
-            <li>Local browser storage first so it works immediately, upgrading to full persistence.</li>
-            <li>Accompanied by a product brief covering target users, trade-offs, and success metrics.</li>
-          </ul>
-
-          <div class="card-footer">
-            <div class="tag-row">
-              <span class="tag">HTML / CSS</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">Product Case Study</span>
-            </div>
-            <button
-              type="button"
-              class="text-link brief-trigger"
-              data-title="Build 01 — Problem &amp; Scope Brief"
-              data-body="Starting as a fast frontend utility in HTML, CSS, and vanilla JavaScript before evolving into a full MERN app. Focus: zero-clutter UX, clear completion feedback, and measurable habit retention."
-            >
-              Read Scope Note →
-            </button>
-          </div>
-        </article>
-
-        <!-- Project 2 -->
-        <article class="project-card" data-status="planned">
-          <div class="card-top">
-            <div>
-              <span class="card-index">BUILD 02 · TARGET: FEB 10, 2027</span>
-              <h3>[Project 2 Name — e.g., Personal Expense &amp; Goal Insights]</h3>
-            </div>
-            <span class="badge badge-planned">Planned</span>
-          </div>
-
-          <p class="problem-line">
-            <strong>Problem:</strong> [State the second real problem—ideally one involving tracking,
-            decisions, or data visibility.]
-          </p>
-
-          <ul class="feature-list">
-            <li>Interactive summaries and visual breakdowns to help users spot patterns quickly.</li>
-            <li>REST API backend with Node, Express, and MongoDB for real multi-session data.</li>
-            <li>Designed for both full-stack engineering depth and product analytics storytelling.</li>
-          </ul>
-
-          <div class="card-footer">
-            <div class="tag-row">
-              <span class="tag">React</span>
-              <span class="tag">Node / Express</span>
-              <span class="tag">MongoDB</span>
-              <span class="tag">Analytics</span>
-            </div>
-            <button
-              type="button"
-              class="text-link brief-trigger"
-              data-title="Build 02 — Problem &amp; Scope Brief"
-              data-body="Planned after Build 01's core flow is live. Will introduce React components, backend APIs, database persistence, and clear user-facing metrics."
-            >
-              Read Scope Note →
-            </button>
-          </div>
-        </article>
-
-        <!-- Project 3 -->
-        <article class="project-card" data-status="planned">
-          <div class="card-top">
-            <div>
-              <span class="card-index">BUILD 03 · TARGET: APR 15, 2027</span>
-              <h3>[Project 3 Name — e.g., Community / Workflow Matcher]</h3>
-            </div>
-            <span class="badge badge-planned">Planned</span>
-          </div>
-
-          <p class="problem-line">
-            <strong>Problem:</strong> [State the third problem you want to test with real users by
-            spring 2027.]
-          </p>
-
-          <ul class="feature-list">
-            <li>End-to-end MERN application built from day one with user feedback loops.</li>
-            <li>Focus on solving a clear bottleneck with simple, intuitive user flows.</li>
-            <li>Full post-launch retrospective on user feedback, bugs fixed, and next iterations.</li>
-          </ul>
-
-          <div class="card-footer">
-            <div class="tag-row">
-              <span class="tag">MERN Stack</span>
-              <span class="tag">User Testing</span>
-              <span class="tag">Case Study</span>
-            </div>
-            <button
-              type="button"
-              class="text-link brief-trigger"
-              data-title="Build 03 — Problem &amp; Scope Brief"
-              data-body="Capstone build combining everything learned from Builds 01 and 02, shipped end-to-end with real user testing before the end of April 2027."
-            >
-              Read Scope Note →
-            </button>
-          </div>
-        </article>
       </div>
     </section>
 
-    <!-- Product Teardowns Section -->
-    <section id="teardowns" class="section">
-      <div class="section-header">
-        <div>
-          <h2>Product Teardowns</h2>
-          <p class="section-desc">
-            Short breakdowns of real products—pinpointing friction, proposing fixes, and defining
-            success metrics.
-          </p>
+    <!-- 3. Product Case Studies -->
+    <section id="case-studies" class="section section-alt">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-tag">Product Thinking</span>
+          <h2>Product Case Studies</h2>
+          <p>Breaking down problems from user research to proposed solution and success metrics.</p>
         </div>
-      </div>
 
-      <div class="teardown-grid">
-        <article class="teardown-card">
-          <span class="mini-label">TEARDOWN #01 · JAN 2027</span>
-          <h3>[App Name]: Simplifying [Onboarding / Core Action]</h3>
-          <p>
-            Diagnosing where new or returning users drop off, sketching a cleaner flow, and picking
-            one north-star metric to track impact.
-          </p>
-          <span class="card-meta">Drafting · Publishing Soon</span>
-        </article>
+        <div class="cases-container">
+          <!-- Case Study 1 -->
+          <div class="case-card fade-up">
+            <div class="case-header">
+              <div>
+                <span class="tag">Case Study 01 · EdTech & AI</span>
+                <h3>Reducing Information Overload for Engineering Students</h3>
+              </div>
+              <button class="case-toggle" aria-expanded="false">View Breakdown +</button>
+            </div>
+            <div class="case-body">
+              <div class="case-grid">
+                <div>
+                  <h4>Problem</h4>
+                  <p>Students waste hours switching between PDFs, lecture notes, and fragmented links while trying to prepare for exams and projects.</p>
+                </div>
+                <div>
+                  <h4>Target Users</h4>
+                  <p>Undergraduate engineering students balancing coursework, hackathons, and placement preparation.</p>
+                </div>
+                <div>
+                  <h4>Research</h4>
+                  <p>Informal interviews with peers revealed that 70%+ preferred concise topic summaries paired with quick self-checks over long AI chat threads.</p>
+                </div>
+                <div>
+                  <h4>Solution</h4>
+                  <p>Designing a structured upload-to-summary flow with source citations and guided revision prompts instead of an open-ended blank prompt box.</p>
+                </div>
+              </div>
+              <div class="case-metrics">
+                <strong>Success Metrics to Track:</strong> Task completion rate · Time-to-first-summary · 7-day returning users · Summary usefulness rating.
+              </div>
+            </div>
+          </div>
 
-        <article class="teardown-card">
-          <span class="mini-label">TEARDOWN #02 · FEB 2027</span>
-          <h3>[App Name]: Improving Discovery &amp; Retention</h3>
-          <p>
-            Evaluating how users find value on repeat visits and proposing low-effort, high-clarity
-            UX improvements.
-          </p>
-          <span class="card-meta">Queued · Feb 2027</span>
-        </article>
-
-        <article class="teardown-card">
-          <span class="mini-label">TEARDOWN #03 · MAR 2027</span>
-          <h3>[App Name]: Friction Points in Everyday Workflows</h3>
-          <p>
-            Breaking down edge cases, empty states, and decision fatigue in a tool used regularly.
-          </p>
-          <span class="card-meta">Queued · Mar 2027</span>
-        </article>
+          <!-- Case Study 2 -->
+          <div class="case-card fade-up">
+            <div class="case-header">
+              <div>
+                <span class="tag">Case Study 02 · Community & Operations</span>
+                <h3>Streamlining Volunteer Coordination & Event Execution</h3>
+              </div>
+              <button class="case-toggle" aria-expanded="false">View Breakdown +</button>
+            </div>
+            <div class="case-body">
+              <div class="case-grid">
+                <div>
+                  <h4>Problem</h4>
+                  <p>Managing multi-team community drives via scattered WhatsApp groups caused missed deadlines, duplicate tasks, and unclear ownership.</p>
+                </div>
+                <div>
+                  <h4>Target Users</h4>
+                  <p>Student leaders, club volunteers, and external community partners coordinating on-ground initiatives.</p>
+                </div>
+                <div>
+                  <h4>Research</h4>
+                  <p>Mapped end-to-end event workflows during Rotaract drives to identify bottlenecks in approvals, logistics, and post-event reporting.</p>
+                </div>
+                <div>
+                  <h4>Solution</h4>
+                  <p>Introduced a centralized checklist, clear role ownership matrix, and lightweight feedback form for every stakeholder group.</p>
+                </div>
+              </div>
+              <div class="case-metrics">
+                <strong>Success Metrics Tracked:</strong> On-time task completion · Volunteer turnout rate · Stakeholder satisfaction · Post-event report turnaround.
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Public Build Log Section -->
-    <section id="build-log" class="section">
-      <div class="section-header">
-        <div>
-          <h2>Currently Building &amp; Learning</h2>
-          <p class="section-desc">
-            Shipping first and learning just-in-time rather than waiting to finish every course
-            before writing code.
-          </p>
+    <!-- 4. Experience & Leadership -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-tag">Track Record</span>
+          <h2>Experience & Leadership</h2>
+          <p>Blending technical execution with cross-functional ownership and real-world community impact.</p>
         </div>
-      </div>
 
-      <div class="log-box">
-        <ul class="log-list">
-          <li>
-            <span class="log-status done">SHIPPED</span>
-            <span>Launched v1 portfolio skeleton with HTML &amp; CSS and locked in the 3-build roadmap.</span>
-          </li>
-          <li>
-            <span class="log-status active">NOW</span>
-            <span>Learning JavaScript fundamentals while scoping and building Project #1.</span>
-          </li>
-          <li>
-            <span class="log-status next">NEXT</span>
-            <span>Step into React, then Node, Express, and MongoDB as Project #2 &amp; #3 require them.</span>
-          </li>
-          <li>
-            <span class="log-status habit">DAILY</span>
-            <span>Practicing DSA problem-solving alongside weekly project &amp; teardown milestones.</span>
-          </li>
-        </ul>
+        <div class="timeline">
+          <!-- Rotaract Leadership -->
+          <div class="timeline-item fade-up">
+            <div class="timeline-meta">
+              <span class="timeline-role-type">Leadership · PM-Relevant Experience</span>
+              <span class="timeline-date">Update Dates</span>
+            </div>
+            <h3>Community Service Director</h3>
+            <p class="timeline-org">
+              <a href="https://www.racpunewarje.org/" target="_blank" rel="noopener" class="inline-link">Rotaract Club of Pune Warje ↗</a>
+            </p>
+            <ul class="timeline-points">
+              <li><strong>Stakeholder Coordination:</strong> Aligned volunteers, club leadership, and external community partners to plan and execute service initiatives.</li>
+              <li><strong>Project Execution:</strong> Owned end-to-end delivery from problem scoping and resource planning to on-ground execution and post-event review.</li>
+              <li><strong>Community Impact:</strong> Worked directly with real communities to understand ground realities—building empathy and prioritization skills directly transferable to product management.</li>
+            </ul>
+          </div>
+
+          <!-- Internship Placeholder -->
+          <div class="timeline-item fade-up">
+            <div class="timeline-meta">
+              <span class="timeline-role-type">Internship</span>
+              <span class="timeline-date">Update Dates</span>
+            </div>
+            <h3>Software / Product Development Intern</h3>
+            <p class="timeline-org">Company or Organization Name</p>
+            <ul class="timeline-points">
+              <li>Add your key engineering deliverables, collaboration with cross-functional teams, and measurable outcomes (latency, usage, time saved).</li>
+              <li>Highlight how your technical work supported a specific business objective or user workflow.</li>
+            </ul>
+          </div>
+
+          <!-- Extracurricular / Hackathon -->
+          <div class="timeline-item fade-up">
+            <div class="timeline-meta">
+              <span class="timeline-role-type">Extracurricular · Technical</span>
+              <span class="timeline-date">Update Dates</span>
+            </div>
+            <h3>Hackathons & Technical Communities</h3>
+            <p class="timeline-org">Various Initiatives</p>
+            <ul class="timeline-points">
+              <li>Rapidly prototyped AI and full-stack solutions under tight deadlines, pitching both technical architecture and business viability.</li>
+              <li>Update with specific awards, club roles, or technical workshops you have organized or contributed to.</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- 5. About -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text fade-up">
+            <span class="section-tag">About Me</span>
+            <h2>Operating at the Intersection of Business & Technology</h2>
+            <p>
+              I am an <strong>Electronics & Computer Engineering</strong> student who enjoys both building software and questioning <em>why</em> it should be built in the first place.
+            </p>
+            <p>
+              Rather than treating code and business strategy as separate silos, I focus on understanding users, defining clear problems, shipping practical full-stack and AI-powered solutions, and learning from real feedback.
+            </p>
+            <div class="education-box">
+              <h4>Education</h4>
+              <p><strong>B.E. / B.Tech in Electronics & Computer Engineering</strong></p>
+              <p class="muted">Add College Name · Expected Graduation Year</p>
+            </div>
+          </div>
+
+          <div class="skills-panel fade-up">
+            <div class="skill-group">
+              <h4>Technical & AI</h4>
+              <div class="chips">
+                <span>HTML / CSS / JS</span>
+                <span>React / Next.js</span>
+                <span>Node.js / APIs</span>
+                <span>Python</span>
+                <span>LLM Integrations</span>
+                <span>SQL / Databases</span>
+                <span>Git & Vercel</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Product & Business</h4>
+              <div class="chips">
+                <span>Product Discovery</span>
+                <span>User Research</span>
+                <span>MVP Scoping</span>
+                <span>Stakeholder Management</span>
+                <span>Funnel & KPI Analysis</span>
+                <span>Experimentation</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Interests</h4>
+              <div class="chips">
+                <span>Applied AI</span>
+                <span>Product Strategy</span>
+                <span>UX Design</span>
+                <span>Tech Startups</span>
+                <span>Community Impact</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact -->
     <section id="contact" class="section contact-section">
-      <h2>Get in Touch</h2>
-      <p class="section-desc">
-        Open to Product, Analytics, and Full-Stack/Frontend internship opportunities for Summer 2027,
-        as well as honest feedback on my builds.
-      </p>
-
-      <div class="contact-row">
-        <button type="button" class="btn btn-primary" id="copyEmailBtn" data-email="your.email@example.com">
-          Copy Email (your.email@example.com)
-        </button>
-        <a href="mailto:your.email@example.com" class="btn btn-secondary">Open Mail App ↗</a>
+      <div class="container contact-inner fade-up">
+        <span class="section-tag">Get in Touch</span>
+        <h2>Let’s Build Something Meaningful</h2>
+        <p>
+          Open to Software Development, Product Analyst, APM, and Business × Tech opportunities, as well as thoughtful collaborations.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:dudhediyammahek06@gmail.com" class="btn btn-primary">Email Me</a>
+          <a href="https://www.linkedin.com/in/mmahek-dudhediya/" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>
+          <a href="https://github.com/MDTech06" target="_blank" rel="noopener" class="btn btn-secondary">GitHub ↗</a>
+        </div>
       </div>
-      <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="footer">
     <div class="container footer-inner">
-      <span>© <span id="year"></span> [Your Name]</span>
-      <span>Built with HTML, CSS &amp; JavaScript · Updated in public</span>
+      <p>© <span id="year"></span> Mmahek Dudhediya. Crafted with a Business × Tech mindset.</p>
+      <a href="#home">Back to top ↑</a>
     </div>
   </footer>
-
-  <!-- Scope Brief Modal -->
-  <div class="modal-backdrop" id="briefModal" aria-hidden="true">
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-head">
-        <h3 id="modalTitle">Scope Note</h3>
-        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">
-          ✕
-        </button>
-      </div>
-      <p id="modalBody" class="modal-body"></p>
-    </div>
-  </div>
 
   <script src="script.js"></script>
 </body>
